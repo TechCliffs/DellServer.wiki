@@ -11,7 +11,9 @@ The default local export file location:
 * Ubuntu: User Home directory 
 * Windows: -...-
 # Export Location:
-
+## CIFS
+## NFS
+## Local
 
 # Commands options
 * -f <filename> — This option enables you to save the RAC configuration to a file. and also enables the subcommand to write the device configuration to a file. This option is not supported in Firmware RACADM interface.
