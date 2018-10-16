@@ -5,11 +5,11 @@ To Export : > racadm **get** -f (filename)
 
 To Import : >racadm **set** -f (file_name).xml -t xml
 ### RACADM Remote example
-**get**
+export - **get**
 > racadm -r (iDrac ip/hostname) -u (iDRAC username) -p (iDRAC Password) get -f (filename) -t (Type) -l (export location)
 > racadm -r 192.168.1.20 -u root -p calvin get -f 14Gconfig - type xml -l 192.168.0:/myshare
 
-**set**
+import - **set**
 > racadm -r (iDrac ip/hostname) -u (iDRAC username) -p (iDRAC Password) set -f (filename) -t (Type) -l (export location)
 
 > racadm -r 192.168.1.20 -u root -p calvin set -f 14Gconfig - type xml -l 192.168.0:/myshare
@@ -18,10 +18,10 @@ To Import : >racadm **set** -f (file_name).xml -t xml
 ### RACADM Local example
 > racadm **get/set** -f (filename) -t (type)
 
-**get**
+export - **get**
 > racadm get -f 14Gconfig -t xml
 
-**set**
+import - **set**
 > racadm set -f 14Gconfig -t xml 
 
 
