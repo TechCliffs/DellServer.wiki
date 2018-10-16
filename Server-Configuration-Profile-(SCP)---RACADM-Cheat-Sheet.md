@@ -25,7 +25,7 @@ import - **set**
 > racadm set -f 14Gconfig -t xml 
 
 
-# Commands options
+### get Commands options
 * -f <filename>—This option enables you to export multiple object values to a file. This option is not supported in the Firmware RACADM interface.
 * -u—Specifies user name of the remote CIFS share to which the file must be exported.
 * -p—Specifies password for the remote CIFS share to which the file must be exported.
