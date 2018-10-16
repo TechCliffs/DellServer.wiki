@@ -23,7 +23,7 @@ The default local export file location:
 * -p—Specifies password for the remote CIFS share to which the file must be exported.
 * -l—Specifies network share location to which the file is exported.
 * -t—Specifies the file type to be exported.
-* The valid values are:
+The valid values are:
 
 > * JSON—It exports the SCP JSON file to a network share file.
 > * xml—It exports the SCP xml format file, either to a local or network share file.
