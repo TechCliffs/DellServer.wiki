@@ -7,13 +7,12 @@ RACADM Server Configuration File Commands
 ## RACADM Local
 > racadm get -f (filename) -t (type)
 > racadm get -f R640master -t xml - clone
-The default local export file location:
-* Ubuntu: User Home directory 
-* Windows: -...-
+
 # Export Location:
 ## CIFS
 ## NFS
 ## Local
+The default local export file location:
 * Ubuntu: User Home directory 
 * Windows: -...-
 
