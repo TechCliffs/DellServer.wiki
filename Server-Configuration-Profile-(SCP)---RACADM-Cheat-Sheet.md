@@ -33,7 +33,13 @@ The valid values are:
 * --includeph—Specifies that the output of the passwords included in the exported configuration .xml file are in the hashed format.
 # Export Location:
 ## CIFS
+racadm get -f file -t xml -u cifuser -p cifpassword -l //192.168.0/share 
 ## NFS
+> racadm get -f file -t xml -l 10.1.12.13:/myshare
+## HTTP
+> racadm get -f file -t xml -u httpuser -p httppwd -l http://test.com/myshare
+## HTTPS
+> racadm get -f file -t xml -u httpuser -p httppwd -l https://test.com/myshare
 ## Local
 The default local export file location:
 * Ubuntu: User Home directory 
