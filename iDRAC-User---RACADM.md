@@ -3,6 +3,7 @@ RACADM - > iDRAC.User
 ## Changing Login Password Using RACADM
 To change the password, run the following RACADM command:
 > racadm set iDRAC.Users.<index>.Password <Password>
+
 <index> is a value from 1 to 16 (indicates the user account)
 <password> is the new user—defined password.
 ### Change Default user Password: 
