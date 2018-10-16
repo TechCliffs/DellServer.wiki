@@ -9,13 +9,6 @@ RACADM Server Configuration File Commands
 
 > racadm get -f R640master -t xml - clone
 
-# Export Location:
-## CIFS
-## NFS
-## Local
-The default local export file location:
-* Ubuntu: User Home directory 
-* Windows: -...-
 
 # Commands options
 * -f <filename>—This option enables you to export multiple object values to a file. This option is not supported in the Firmware RACADM interface.
@@ -34,3 +27,10 @@ The valid values are:
 * --replace—Gets the configuration .xml files with the system-related details such as service tag.
 * -c—Specifies the FQDD or list of FQDDs separated by ',' of the components for which the configurations should be exported. If this option is not specified, the configuration related to all the components are exported.
 * --includeph—Specifies that the output of the passwords included in the exported configuration .xml file are in the hashed format.
+# Export Location:
+## CIFS
+## NFS
+## Local
+The default local export file location:
+* Ubuntu: User Home directory 
+* Windows: -...-
