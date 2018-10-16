@@ -6,6 +6,7 @@ RACADM Server Configuration File Commands
 
 ## RACADM Local
 > racadm get -f (filename) -t (type)
+
 > racadm get -f R640master -t xml - clone
 
 # Export Location:
