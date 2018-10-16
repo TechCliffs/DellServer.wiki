@@ -1,5 +1,5 @@
 RACADM Server Configuration File Commands
-# Sample Commands
+# Commands
 
 ## RACADM Remote
 
