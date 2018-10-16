@@ -9,14 +9,27 @@ To change the password, run the following RACADM command:
 ### Change Default user Password: 
 Default user <index> value of 1
 > racadm set iDRAC.Users.1.Password ADMIN
-
-
+##  User Permissions or Privilege 
+|iDRAC Specific User Privilege	|Privilege Bit Mask|
+|---|---|
+|Log in to iDRAC | 0x00000001 |
+|Configure iDRAC|0x00000002|
+|Configure Users|0x00000004|
+|Clear Logs|0x00000008|
+|Execute Server Control Commands|0x00000010|
+|Access Virtual Console|0x00000020|
+|Access Virtual Media|0x00000040|
+|Test Alerts|0x00000080|
+|Execute Debug Commands|0x00000100|
 ## Create second user with Administrator Privileges:
 1. Set the index and user name.
 > racadm set idrac.users.<index>.username <user_name>
+Example> racadm set idrac.users.2.username ADMIN
 2. Set the password.
 > racadm set idrac.users.<index>.password <password>
+Example> racadm set idrac.users.2.password ADMIN
 3. Set the user privileges.
+
 4. Enable the user.
 > racadm set.idrac.users.<index>.enable 1
 
