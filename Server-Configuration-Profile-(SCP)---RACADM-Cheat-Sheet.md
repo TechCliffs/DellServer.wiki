@@ -1,9 +1,9 @@
 RACADM Server Configuration File Commands
 # Commands
 
-To Export : > racadm get -f (filename)
+To Export : > racadm **get** -f (filename)
 
-To Import : >racadm set -f (file_name).xml -t xml
+To Import : >racadm **set** -f (file_name).xml -t xml
 ### RACADM Remote example
 > racadm -r (iDrac ip/hostname) -u (iDRAC username) -p (iDRAC Password) get -f (filename) -t (Type) -l (export location)
 
