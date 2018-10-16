@@ -18,15 +18,19 @@ The default local export file location:
 * Windows: -...-
 
 # Commands options
-* -f <filename> — This option enables you to save the RAC configuration to a file. and also enables the subcommand to write the device configuration to a file. This option is not supported in Firmware RACADM interface.
-* -u — Specifies user name of the remote share from where the file must be exported.
-* -p — Specifies password for the remote share from where the file must be exported.
-* -l — Specifies network share location from where the file must be exported.
-* -t — Specifies the file type that must be exported. Valid values are xml and ini. These options are not case-sensitive. ini exports the legacy configuration file. The ini file cannot be exported to a remote share. If -t is not specified, then the ini file is exported.
-* NOTE: To import or export .xml config files, Lifecycle Controller version 1.1 or later is required.
-* --clone — Gets the configuration .xml files without system-related details such as Service Tag. The .xml file received does not have any virtual disk creation option.
-* --replace — Gets the configuration .xml files with the system-related details such as Service Tag.
-* -c — Specifies the FQDD or list of FQDDs separated by ',' of the components for which the configurations should be exported. If this option is not specified, the configuration related to all the components are exported.
-* --includeph — Specifies that the password hash should be included in the exported configuration .xml file.
+* -f <filename>—This option enables you to export multiple object values to a file. This option is not supported in the Firmware RACADM interface.
+* -u—Specifies user name of the remote CIFS share to which the file must be exported.
+* -p—Specifies password for the remote CIFS share to which the file must be exported.
+* -l—Specifies network share location to which the file is exported.
+* -t—Specifies the file type to be exported.
+* The valid values are:
 
+> * JSON—It exports the SCP JSON file to a network share file.
+> * xml—It exports the SCP xml format file, either to a local or network share file.
+> * ini—It exports the legacy configuration file. If -t is not specified, then the ini format file is exported. It can only be exported to a local file.
 
+* NOTE: To import or export Server Configuration Profile xml files, Lifecycle Controller version 1.1 or later is required.
+* --clone—Gets the configuration .xml files without system-related details such as service tag. The .xml file received does not have any virtual disk creation option.
+* --replace—Gets the configuration .xml files with the system-related details such as service tag.
+* -c—Specifies the FQDD or list of FQDDs separated by ',' of the components for which the configurations should be exported. If this option is not specified, the configuration related to all the components are exported.
+* --includeph—Specifies that the output of the passwords included in the exported configuration .xml file are in the hashed format.
