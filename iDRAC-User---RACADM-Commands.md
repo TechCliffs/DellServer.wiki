@@ -1,4 +1,4 @@
-# iDRAC Users Settings
+# iDRAC Users Settings for iDRAC9 and 14G PowerEdge Servers
 RACADM - > iDRAC.User 
 ## Changing Login Password Using RACADM
 To change the password, run the following RACADM command:
