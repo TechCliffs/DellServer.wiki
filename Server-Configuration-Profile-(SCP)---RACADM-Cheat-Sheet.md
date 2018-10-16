@@ -16,10 +16,11 @@ To Import : >racadm **set** -f (file_name).xml -t xml
 
 
 ### RACADM Local example
-> racadm get -f (filename) -t (type)
-
+> racadm **get/set** -f (filename) -t (type)
+**get**
 > racadm get -f 14Gconfig -t xml
 
+**set**
 > racadm set -f 14Gconfig -t xml 
 
 
