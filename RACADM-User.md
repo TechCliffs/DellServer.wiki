@@ -1,0 +1,32 @@
+# iDRAC Users Settings
+RACADM - > iDRAC.User 
+## Changing Default Login Password Using RACADM
+To change the password, run the following RACADM command:
+> racadm set iDRAC.Users.<index>.Password <Password>
+where, <index> is a value from 1 to 16 (indicates the user account) and <password> is the new user—
+defined password.
+Example: racadm set iDRAC.Users.1.Password ADMIN
+## Create second User with Administrator Privileges:
+1. Set the index and user name.
+> racadm set idrac.users.<index>.username <user_name>
+2. Set the password.
+> racadm set idrac.users.<index>.password <password>
+3. Set the user privileges.
+4. Enable the user.
+> racadm set.idrac.users.<index>.enable 1
+
+### Settings to Know:
+* iDRAC.Users.Enable (Read or Write)
+* iDRAC.Users.IpmiLanPrivilege (Read or Write)
+* iDRAC.Users.IpmiSerialPrivilege (Read or Write)
+* iDRAC.Users.MD5v3Key (Read or Write)
+* iDRAC.Users.Password (Read or Write)
+* iDRAC.Users.SHA256Password (Read or Write)
+* iDRAC.Users.SHA256PasswordSalt (Read or Write)
+* iDRAC.Users.Privilege (Read or Write)
+* iDRAC.Users.SHA1v3Key (Read or Write)
+* iDRAC.Users.SNMPv3AuthenticationType (Read or Write)
+* iDRAC.Users.SNMPv3Enable (Read or Write)
+* iDRAC.Users.SNMPv3PrivacyType (Read or Write)
+* iDRAC.Users.SolEnable (Read or Write)
+* iDRAC.Users.UserName (Read or Write)
