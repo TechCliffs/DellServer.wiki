@@ -11,7 +11,7 @@ Default user <index> value of 1
 > racadm set iDRAC.Users.1.Password ADMIN
 
 
-## Create second User with Administrator Privileges:
+## Create second user with Administrator Privileges:
 1. Set the index and user name.
 > racadm set idrac.users.<index>.username <user_name>
 2. Set the password.
