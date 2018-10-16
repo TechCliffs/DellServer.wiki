@@ -1,6 +1,6 @@
 RACADM Server Configuration File Commands
-# Commands
-## Copy
+# Commands: Export
+
 racadm get -f (filename)
 ### RACADM Remote example
 > racadm -r (iDrac ip/hostname) -u (iDRAC username) -p (iDRAC Password) get -f (filename) -t (Type) -l (export location)
@@ -12,7 +12,7 @@ racadm get -f (filename)
 
 > racadm get -f 14Gconfig -t xml - clone
 
-## Import
+# Command: Import
 
 # Commands options
 * -f <filename>—This option enables you to export multiple object values to a file. This option is not supported in the Firmware RACADM interface.
