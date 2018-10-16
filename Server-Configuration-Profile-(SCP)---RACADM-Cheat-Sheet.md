@@ -7,12 +7,19 @@ To Import : >racadm **set** -f (file_name).xml -t xml
 ### RACADM Remote example
 > racadm -r (iDrac ip/hostname) -u (iDRAC username) -p (iDRAC Password) get -f (filename) -t (Type) -l (export location)
 
+> racadm -r (iDrac ip/hostname) -u (iDRAC username) -p (iDRAC Password) set -f (filename) -t (Type) -l (export location)
+
 > racadm -r 192.168.1.20 -u root -p calvin get -f 14Gconfig - type xml -l 192.168.0:/myshare
+
+> racadm -r 192.168.1.20 -u root -p calvin set -f 14Gconfig - type xml -l 192.168.0:/myshare
+
 
 ### RACADM Local example
 > racadm get -f (filename) -t (type)
 
-> racadm get -f 14Gconfig -t xml - clone
+> racadm get -f 14Gconfig -t xml
+> racadm set -f 14Gconfig -t xml 
+
 
 # Commands options
 * -f <filename>—This option enables you to export multiple object values to a file. This option is not supported in the Firmware RACADM interface.
