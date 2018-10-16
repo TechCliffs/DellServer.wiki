@@ -18,6 +18,7 @@ To Import : >racadm **set** -f (file_name).xml -t xml
 > racadm get -f (filename) -t (type)
 
 > racadm get -f 14Gconfig -t xml
+
 > racadm set -f 14Gconfig -t xml 
 
 
