@@ -1,1 +1,1 @@
-Welcome to the DellServer wiki!
+A home for my collection of notes for everything. Mainly 14G PowerEdge Servers
