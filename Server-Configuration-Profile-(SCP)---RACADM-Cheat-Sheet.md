@@ -1,5 +1,5 @@
 RACADM Server Configuration File Commands
-# Commands: Export
+# Commands
 
 racadm get -f (filename)
 ### RACADM Remote example
@@ -11,8 +11,6 @@ racadm get -f (filename)
 > racadm get -f (filename) -t (type)
 
 > racadm get -f 14Gconfig -t xml - clone
-
-# Command: Import
 
 # Commands options
 * -f <filename>—This option enables you to export multiple object values to a file. This option is not supported in the Firmware RACADM interface.
